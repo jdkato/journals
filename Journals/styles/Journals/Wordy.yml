@@ -5,6 +5,7 @@ message: "Use '%s' instead of '%s'."
 link: https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:
